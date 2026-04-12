@@ -22,7 +22,7 @@ const ContactSection = () => {
                     Our Location
                   </h4>
                   <p className="text-gray-600 dark:text-gray-300">
-                    Prithvi Path, Dharan-2, Sunsari
+                    Birgunj-16, Nepal
                   </p>
                 </div>
               </div>
@@ -35,7 +35,7 @@ const ContactSection = () => {
                     Phone number
                   </h4>
                   <p className="text-gray-600 dark:text-gray-300">
-                    98765432103, 021-543213
+                    977-9818062229
                   </p>
                 </div>
               </div>
@@ -48,7 +48,7 @@ const ContactSection = () => {
                     Email address
                   </h4>
                   <p className="text-gray-600 dark:text-gray-300">
-                    info@codeit.com.np
+                    amresh981806@gmail.com
                   </p>
                 </div>
               </div>
